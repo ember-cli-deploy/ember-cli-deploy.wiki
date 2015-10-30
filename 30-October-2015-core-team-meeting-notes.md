@@ -1,3 +1,5 @@
+Attending: @lukemelia, @achambers, @ghedamat, @duizendnegen
+
 ##Features
 
  * pattern for deploying ember addons with ember-cli (Luke)
