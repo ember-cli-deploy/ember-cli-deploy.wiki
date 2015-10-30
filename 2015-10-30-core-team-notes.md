@@ -1,5 +1,3 @@
-# Core Team Meeting Notes October 30, 2015
-
 ##Features
 
  * pattern for deploying ember addons with ember-cli (Luke)
